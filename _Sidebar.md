@@ -12,6 +12,8 @@
 - [Mako Tan](mako-tan)
 - [Vichya Zerkov](vichya-zerkov)
 - [Yuri Chekov](Yuri-chekov)
+- [Janice](janice)
+- [Asha Chamnara](asha-chamnara)
 
 ## Factions
 - [Free Captains](free-captains)
