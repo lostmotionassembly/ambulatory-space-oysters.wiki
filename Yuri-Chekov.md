@@ -1,0 +1,1 @@
+- Scientist/researcher (?) stationed at [outpost 315-b](outpost-315-b)
