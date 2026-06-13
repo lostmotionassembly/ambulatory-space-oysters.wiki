@@ -1,0 +1,4 @@
+- Traders (?) ship
+- Formerly owned by [Darik](dark-qal). Following his death, the ship was commandeered by the [Crew](crew)
+- Has a hidden cargo hold for smuggling
+- Drift drive currently out of commission
