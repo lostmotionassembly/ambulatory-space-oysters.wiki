@@ -1,0 +1,1 @@
+- Conglomerate corporation run by priests of [Abadar](https://starfinderwiki.com/wiki/Abadar), [god](https://starfinderwiki.com/wiki/God) of civilization, trade, and wealth that is also the defacto church of Abadar
