@@ -1,0 +1,2 @@
+- Run-down mining outpost with attached research facilities situated in the asteroid belt of the theta system.
+- Recently invaded by the [Swarm](swarm). Hopelessly outgunned, the station was abandoned by the inhabitants.
