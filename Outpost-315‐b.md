@@ -1,0 +1,2 @@
+- Last known location of Dr. [Yuri Chekov](yuri-chekov)
+- Recently overrun by a goblin raiding party.
