@@ -2,4 +2,4 @@ A wiki for the as yet unnamed Starfinders 2e campaign.
 
 ## Change Log
 
-- 2026.06.13 Hashed out the general structure of the wiki
+- **2026.06.13:** Hashed out the general structure of the wiki
