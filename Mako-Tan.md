@@ -1,0 +1,2 @@
+- Lashunta preacher/healer
+- Last seen on station [Theta-473](theta-473)
