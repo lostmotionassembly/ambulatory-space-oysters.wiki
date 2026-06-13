@@ -9,10 +9,10 @@
 - [Outpost 315-b](outpost-315-b)
 
 ## NPCs
-- [Darik Qal](Darik-qal)
+- [Darik Qal](darik-qal)
 - [Mako Tan](mako-tan)
 - [Vichya Zerkov](vichya-zerkov)
-- [Yuri Chekov](Yuri-chekov)
+- [Yuri Chekov](yuri-chekov)
 - [Janice](janice)
 - [Asha Chamnara](asha-chamnara)
 
@@ -22,4 +22,4 @@
 - [AbadarCorp](abadarcorp)
 
 ## Items
-- [Serpent's Breath](serpents-breath)
+- [Serpent's Breath](serpent's-breath)
