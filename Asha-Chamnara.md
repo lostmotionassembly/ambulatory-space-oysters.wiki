@@ -1,0 +1,2 @@
+- Sherif of [Theta-473](theta-473)
+- Last seen evacuating the station following an invasion by the [Swarm](swarm)
