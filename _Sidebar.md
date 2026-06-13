@@ -6,6 +6,7 @@
 ## Locations
 - [Theta-473](theta-473)
 - [Xephos Reach](xephos-reach)
+- [Outpost 315-b](outpost-315-b)
 
 ## NPCs
 - [Darik Qal](Darik-qal)
