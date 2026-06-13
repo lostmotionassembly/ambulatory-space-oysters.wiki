@@ -1,3 +1,3 @@
 - Deceased: killed during the [Swarm](swarm) invasion of station [Theta-473](theta-473)
 - Fish person (?) trader/smuggler. Seemed to specialise in illicit organic materials.
-- Former owner/captain of the [Serpent's Breath](serpents-breath), since commandeered by the [Crew](crew)
+- Former owner/captain of the [Serpent's Breath](serpent's-breath), since commandeered by the [Crew](crew)
