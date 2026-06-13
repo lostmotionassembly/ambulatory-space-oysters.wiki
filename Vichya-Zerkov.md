@@ -1,3 +1,3 @@
 - Ratfolk/Ysoki, possible member of the [Free Captains](free-captains)
-- Associate of [Darrick](Darrick)
+- Associate of [Darrick](darrick-kal)
 - Sends the [Crew](crew) to check on Dr. [Yuri Chekov](Yuri-chekov)
