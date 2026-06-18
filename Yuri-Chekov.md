@@ -1,1 +1,2 @@
-- Scientist/researcher (?) stationed at [outpost 315-b](outpost-315-b)
+- Scientist/researcher (TBC?) stationed at [outpost 315-b](outpost-315-b)
+- Chekov's name does *not* appear on staff list at the outpost, suggesting that he was making some manner of visit or delivery. Redacted delivery logs suggest these visits may have been off the books
