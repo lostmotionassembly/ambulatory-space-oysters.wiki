@@ -1,1 +1,2 @@
-- Kasha, senior researcher at 
+- Kasha, senior researcher at [outpost 315-b](outpost-315-b)
+- Remains found in gory state
