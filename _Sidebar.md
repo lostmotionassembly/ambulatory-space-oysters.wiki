@@ -15,6 +15,9 @@
 - [Yuri Chekov](yuri-chekov)
 - [Janice](janice)
 - [Asha Chamnara](asha-chamnara)
+- [Lemuria Kaito](lemuria-kaito)
+- [Dr. Opel](dr-opel)
+- [Kiroshi Hai](kiroshi-hai)
 
 ## Factions
 - [Free Captains](free-captains)
