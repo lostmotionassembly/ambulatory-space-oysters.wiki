@@ -17,7 +17,9 @@
 - [Asha Chamnara](asha-chamnara)
 - [Lemuria Kaito](lemuria-kaito)
 - [Dr. Opel](dr-opel)
-- [Kiroshi Hai](kiroshi-hai)
+- [Kiroshi Satma](kiroshi-satma)
+- [Las Hai](las-hai)
+- [Dr. Samiat Grouke](samiat-grouke)
 
 ## Factions
 - [Free Captains](free-captains)
