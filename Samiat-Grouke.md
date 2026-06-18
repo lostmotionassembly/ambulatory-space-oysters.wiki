@@ -1,0 +1,2 @@
+- Pahtra xenobiologist at [outpost 315-b](outpost-315-b)
+- Size of quarters and admin privileges of their keycard suggest senior staff member of the research facility
