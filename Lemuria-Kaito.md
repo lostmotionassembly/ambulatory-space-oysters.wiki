@@ -1,2 +1,2 @@
 - Kasatha, senior researcher at [outpost 315-b](outpost-315-b)
-- Remains found in gory state
+- Deceased: remains found in gory state, a decidedly violent cause of death
