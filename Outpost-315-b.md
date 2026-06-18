@@ -1,2 +1,12 @@
+- Research facility part built into an asteroid
 - Last known location of Dr. [Yuri Chekov](yuri-chekov)
-- Recently overrun by a goblin raiding party.
+- Recently overrun by a goblin raiding party
+- Infiltration of the base reveals at least two deaths of staff at the research facility and a void zombie infestation/infection
+- Multiple redacted delivery records suggest *something* being kept off books, possibly tied to [Yuri Chekov](Yuri-chekov)
+- Known members of staff include:
+  - [Lemuria Kaito](lemuria-kaito) (deceased)
+  - [Dr. Opel](dr-opel) (deceased)
+  - [Kiroshi Satma](kiroshi-satma)
+  - [Las Hai](las-hai)
+  - [Dr. Samiat Grouke](samiat-grouke)
+  - Janitor Bob
