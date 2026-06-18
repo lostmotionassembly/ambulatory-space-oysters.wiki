@@ -1,0 +1,1 @@
+- Staff at [outpost 315-b](outpost-315-b). Role uncertain, but possibly security
