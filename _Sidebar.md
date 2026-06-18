@@ -2,6 +2,7 @@
 - [Teemisti Sonja](teemisiti)
 - [Paradox V.IX](vix)
 - [Flasheart](flasheart)
+- [Philadelphia](philadelphia)
 
 ## Locations
 - [Theta-473](theta-473)
