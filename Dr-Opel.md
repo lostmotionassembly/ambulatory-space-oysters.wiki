@@ -1,0 +1,3 @@
+- Senior assistant at [outpost 315-b](outpost-315-b)
+- Transformed into a void zombie
+- Deceased: killed by the [Crew](crew)
