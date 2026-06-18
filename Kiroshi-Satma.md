@@ -1,0 +1,2 @@
+- Senior research at [outpost 315-b](outpost-315-b)
+- Accessed weapons locker at the outpost two weeks prior to the [crew's](crew) arrival
