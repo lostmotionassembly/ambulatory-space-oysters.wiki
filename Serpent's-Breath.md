@@ -1,4 +1,5 @@
 - Traders (?) ship
 - Formerly owned by [Darik](dark-qal). Following his death, the ship was commandeered by the [Crew](crew)
 - Has a hidden cargo hold for smuggling
+- Has a water-tight cabin originally for used by Dark as his quarters.
 - Drift drive currently out of commission
