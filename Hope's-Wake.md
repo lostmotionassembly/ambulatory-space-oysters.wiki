@@ -1,0 +1,2 @@
+- Pegasus 3 colony ship, at least 50 years old and the first ship to colonise the Theta system
+- Presently acting as the organisational hub for the [refugee flotilla](refugee-flotilla)
