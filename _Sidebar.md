@@ -26,7 +26,7 @@
 
 ## Factions
 - [The Crew](crew)
-- [EMC](emc)
+- [ECA](eca)
 - [AAF](aaf)
 - [Free Captains](free-captains)
 - [Swarm](swarm)
