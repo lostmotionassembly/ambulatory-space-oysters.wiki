@@ -26,12 +26,12 @@
 
 ## Factions
 - [The Crew](crew)
-- [Cold Iron Syndicate](cold-iron-syndicate]
 - [EMC](emc)
 - [AAF](aaf)
 - [Free Captains](free-captains)
 - [Swarm](swarm)
 - [AbadarCorp](abadarcorp)
+- [Cold Iron Syndicate](cold-iron-syndicate]
 
 ## Items
 - [Serpent's Breath](serpent's-breath)
