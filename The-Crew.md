@@ -1,0 +1,6 @@
+- Currently comprising: 
+  - [Teemisti Sonja](teemisiti)
+  - [Paradox V.IX](vix)
+  - [Flasheart](flasheart)
+  - [Philadelphia](philadelphia)
+- Operating aboard the [Serpent's Breath](serpents-breath)
