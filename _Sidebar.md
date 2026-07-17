@@ -31,7 +31,7 @@
 - [Free Captains](free-captains)
 - [Swarm](swarm)
 - [AbadarCorp](abadarcorp)
-- [Cold Iron Syndicate](cold-iron-syndicate]
+- [Cold Iron Syndicate](cold-iron-syndicate)
 
 ## Items
 - [Serpent's Breath](serpent's-breath)
