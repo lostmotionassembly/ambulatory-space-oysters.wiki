@@ -1,0 +1,3 @@
+- Small rocky planet in the Theta system, possessing a thin atmosphere, and home to a number of outposts.
+- One outpost in particular is the as yet **unidentified outpost* that is somehow connected to the events of [Outpost 315-B](outpost-315-b). [The Crew](crew) have approached the outpost, and made insinuations that they would leak data received from 315-B to other parties. The outpost then fired upon the Crew.
+- Theta is currently the closest planet to the [Refugee Flotilla](refugee-flotilla)
