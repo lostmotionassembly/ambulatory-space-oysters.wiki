@@ -1,0 +1,3 @@
+- Criminal syndicate
+- Level of influence and reach presently undetermined
+- Vesk members of the syndicate currently running protection rackets on [Hope's Wake](hopes-wake)
