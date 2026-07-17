@@ -3,4 +3,4 @@
   - [Paradox V.IX](vix)
   - [Flasheart](flasheart)
   - [Philadelphia](philadelphia)
-- Operating aboard the [Serpent's Breath](serpents-breath)
+- Operating aboard the [Serpent's Breath](serpent's-breath)
