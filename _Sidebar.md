@@ -8,6 +8,8 @@
 - [Theta-473](theta-473)
 - [Xephos Reach](xephos-reach)
 - [Outpost 315-b](outpost-315-b)
+- [Refugee Flotilla](refugee-flotilla)
+- [Theta-2](theta-2)
 
 ## NPCs
 - [Darik Qal](darik-qal)
@@ -23,9 +25,15 @@
 - [Dr. Samiat Grouke](samiat-grouke)
 
 ## Factions
+- [The Crew](crew)
+- [Cold Iron Syndicate](cold-iron-syndicate]
+- [EMC](emc)
+- [AAF](aaf)
 - [Free Captains](free-captains)
 - [Swarm](swarm)
 - [AbadarCorp](abadarcorp)
 
 ## Items
 - [Serpent's Breath](serpent's-breath)
+- [Iron Aurora](iron-aurora)
+- [Hope's Wake](hope's-wake)
