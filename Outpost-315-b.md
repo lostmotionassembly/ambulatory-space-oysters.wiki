@@ -10,3 +10,5 @@
   - [Las Hai](las-hai)
   - [Dr. Samiat Grouke](samiat-grouke)
   - Janitor Bob
+- The facility uses the shuttle *Mithral 4* for monthly supply runs to [Theta-473](theta-473)
+  - Flight logs reveal that the shuttle has also made a visit to an as yet unidentified outpost on [Theta 2](theta-2), two months prior.
