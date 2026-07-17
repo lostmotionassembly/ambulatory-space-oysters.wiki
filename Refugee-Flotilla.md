@@ -1,0 +1,3 @@
+- Flotilla of approximately 50 ships, primarily carrying the evacuees from the [Theta-473](theta-473)
+- Presently situated between [Theta-2](theta-2) and the asteroid belt
+- The largest vessel is [Hope's Wake](hope's-wake), acting as organisational hub for the flotilla, and presently the seat for the [ECA](eca)
