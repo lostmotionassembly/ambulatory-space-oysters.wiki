@@ -1,3 +1,4 @@
 - Criminal syndicate
 - Level of influence and reach presently undetermined
 - Vesk members of the syndicate currently running protection rackets on [Hope's Wake](hopes-wake)
+- Members of the syndicate were recently hired to perform a hit on the [Crew](crew). The instructions originated from [Theta-2](theta-2).
