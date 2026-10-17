@@ -10,6 +10,7 @@
 - [Outpost 315-b](outpost-315-b)
 - [Refugee Flotilla](refugee-flotilla)
 - [Theta-2](theta-2)
+- [Solar Farms](solar-farms)
 
 ## NPCs
 - [Darik Qal](darik-qal)
@@ -23,6 +24,14 @@
 - [Kiroshi Satma](kiroshi-satma)
 - [Las Hai](las-hai)
 - [Dr. Samiat Grouke](samiat-grouke)
+- [Vaera](vaera)
+- [Shoti](shoti)
+- [Helena Voss](helena-voss)
+- [Mr. Genesis](mr-genesis)
+- [Sable-9](sable-9)
+- [Mara](mara0
+- [Jessa Corn](jessa-corn)
+- [Administrator Thule](thule)
 
 ## Factions
 - [The Crew](crew)
@@ -32,6 +41,10 @@
 - [Swarm](swarm)
 - [AbadarCorp](abadarcorp)
 - [Cold Iron Syndicate](cold-iron-syndicate)
+- [Lithium Mining Corp](lmc)
+- [Lextric](lextric)
+- [Sola Farms](sola-farms)
+- [Kersh-Jodokai](kersh-jodokai)
 
 ## Items
 - [Serpent's Breath](serpent's-breath)
