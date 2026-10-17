@@ -1,0 +1,1 @@
+- Human located on the [Solar Farms](solar-farms). Currently role unknown, but appears to be the leader of the humanoid/biological faction at the farm.
