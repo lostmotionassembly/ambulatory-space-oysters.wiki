@@ -1,1 +1,1 @@
-- Manufacturer of orbital agricutural stations and solar farms
+- Manufacturer of orbital agricultural stations and solar farms
