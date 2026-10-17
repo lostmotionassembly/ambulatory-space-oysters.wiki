@@ -1,0 +1,3 @@
+- Subsidiary of AbadarCorp
+- Primary (documented) facility was located at [Zyphos Reach](zyphos-reach). Current status unknown.
+- Prior to joining the [Crew](crew), [V.IX](vix) had attempted to hack Kersh-Jodokai mainframe, which resulted in them becoming infected with an unidentified virus. 
