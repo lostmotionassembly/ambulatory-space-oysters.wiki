@@ -1,0 +1,5 @@
+- Director of Strategic Resources Department (SRD) at [Lextric Enterprises](lextric)
+- Female Pahtra
+- Bears professional grudge against her co-executive [Shoti](shot). Vaera believes that Shoti's department (Advanced Biological Resources) has unfairly secured the lion's share of funding.
+- One of SRD's responsibilities include the analysis of mining site data
+- The [Crew](crew) have managed to extract data from Vaera's office terminal.
