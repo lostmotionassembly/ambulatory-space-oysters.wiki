@@ -1,0 +1,3 @@
+- Android stationed at the [Solar Farms](solar-farms)
+- Appears to be the leader of a robot uprising at the farms
+- Has some manner of tie to the [AAF](aaf)
