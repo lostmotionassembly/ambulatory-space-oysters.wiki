@@ -42,7 +42,7 @@
 - [AbadarCorp](abadarcorp)
 - [Cold Iron Syndicate](cold-iron-syndicate)
 - [Lithium Mining Corp](lmc)
-- [Lextric](lextric)
+- [Lextric Enterprises](lextric)
 - [Sola Farms](sola-farms)
 - [Kersh-Jodokai](kersh-jodokai)
 
