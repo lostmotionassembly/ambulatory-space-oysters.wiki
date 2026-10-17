@@ -1,0 +1,8 @@
+- VP of Strategic Resources at [Lithium Mining Corp](lmc) (LMC)
+- The [Crew's](crew) recent infiltration of the [Lextric](lextric) offices aboard [Hope's Wake](hope's-wake) have revealed a tranche of documents revealing ties between Lextric and LMC. These documents comprise communications between Voss and [Shoti](shoti) of Lextric. These communications revealed:
+  - LMC instructed Lextric to initiate mining at [outpost 315-b](outpost-315-b)
+  - Months prior to the [Swarm](swarm) attack, LMC instructed Lextric to securely transport biological samples from 315-b to the Special Project's Lab 6 at [Theta-473](theta-473)
+  - Staff from the Lextric's Predictive Analysis Department were requisitioned and reassigned to Lab 6.
+  - Recent orders - roughly co-inciding with the Swarm attack – to Lextric to immediately shut down research and "ensure deniability"
+  - Instructions to Shoti to investigate [Kersh-Jodokai](kersh-jodokai)
+  - Instructions to Shoti to investigate and possibly secure an android designated Vector-5.
