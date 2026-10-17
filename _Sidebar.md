@@ -29,7 +29,7 @@
 - [Helena Voss](helena-voss)
 - [Mr. Genesis](mr-genesis)
 - [Sable-9](sable-9)
-- [Mara](mara0
+- [Mara](mara)
 - [Jessa Corn](jessa-corn)
 - [Administrator Thule](thule)
 
