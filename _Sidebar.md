@@ -17,7 +17,7 @@
 - [Mako Tan](mako-tan)
 - [Vichya Zerkov](vichya-zerkov)
 - [Yuri Chekov](yuri-chekov)
-- [Janeesh](janice)
+- [Janeesh](Janeesh)
 - [Asha Chamnara](asha-chamnara)
 - [Lemuria Kaito](lemuria-kaito)
 - [Dr. Opel](dr-opel)
