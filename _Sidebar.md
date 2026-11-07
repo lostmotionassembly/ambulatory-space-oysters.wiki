@@ -5,8 +5,8 @@
 - [Philadelphia](philadelphia)
 
 ## Locations
-- [Theta-473](theta-473)
-- [Xephos Reach](xephos-reach)
+- [Station Theta-473](theta-473)
+- [Xyphos Reach](Xyphos-reach)
 - [Outpost 315-b](outpost-315-b)
 - [Refugee Flotilla](refugee-flotilla)
 - [Theta-2](theta-2)
@@ -17,7 +17,7 @@
 - [Mako Tan](mako-tan)
 - [Vichya Zerkov](vichya-zerkov)
 - [Yuri Chekov](yuri-chekov)
-- [Janice](janice)
+- [Janeesh](janice)
 - [Asha Chamnara](asha-chamnara)
 - [Lemuria Kaito](lemuria-kaito)
 - [Dr. Opel](dr-opel)
@@ -25,11 +25,11 @@
 - [Las Hai](las-hai)
 - [Dr. Samiat Grouke](samiat-grouke)
 - [Vaera](vaera)
-- [Shoti](shoti)
+- [Xoti Borae](shoti)
 - [Helena Voss](helena-voss)
 - [Mr. Genesis](mr-genesis)
 - [Sable-9](sable-9)
-- [Mara](mara)
+- [Mara Venn](mara)
 - [Jessa Corn](jessa-corn)
 - [Administrator Thule](thule)
 
