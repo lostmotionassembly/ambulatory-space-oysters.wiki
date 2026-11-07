@@ -1,5 +1,5 @@
 ## The Crew
-- [Teemisti Sonja](teemisiti)
+- [Teemisti Sooja](teemisiti)
 - [Paradox V.IX](vix)
 - [Flasheart](flasheart)
 - [Philadelphia](philadelphia)
